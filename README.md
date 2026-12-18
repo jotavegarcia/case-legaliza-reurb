@@ -21,8 +21,10 @@ Atuei na evolução da camada **front-end e experiência do usuário (UI/UX)** s
 - Git & GitHub
 
 ## 📸 Capturas de Tela
-![Captura de tela 1](docs/print1.PNG)
-![Captura de tela 2](docs/print2.PNG)
+
+<img src="docs/print.PNG" alt="Captura de tela 1" width="500">
+<img src="docs/print1.png" alt="Captura de tela 2" width="500">
+
 
 | Desktop | Mobile |
 | :---: | :---: |
