@@ -21,12 +21,12 @@ Atuei na evolução da camada **front-end e experiência do usuário (UI/UX)** s
 - Git & GitHub
 
 ## 📸 Capturas de Tela
-![Captura de tela 1](docs/print.png)
-![Captura de tela 2](docs/print1.png)
+![Captura de tela 1](docs/print.PNG)
+![Captura de tela 2](docs/print1.PNG)
 
 | Desktop | Mobile |
 | :---: | :---: |
-| ![Desktop](docs/desktop.png) | ![Mobile](docs/mobile.png) |
+| ![Desktop](docs/desktop.PNG) | ![Mobile](docs/mobile.PNG) |
 
 ## 🔗 Site no ar
 - [Legaliza REURB](https://legalizareurb.com.br/)
