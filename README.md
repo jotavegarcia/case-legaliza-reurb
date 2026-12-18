@@ -22,8 +22,8 @@ Atuei na evolução da camada **front-end e experiência do usuário (UI/UX)** s
 
 ## 📸 Capturas de Tela
 
-<img src="docs/print.PNG" alt="Captura de tela 1" width="500">
-<img src="docs/print1.png" alt="Captura de tela 2" width="500">
+<img src="docs/print1.PNG" alt="Captura de tela 1" width="500">
+<img src="docs/print2.PNG" alt="Captura de tela 2" width="500">
 
 
 | Desktop | Mobile |
