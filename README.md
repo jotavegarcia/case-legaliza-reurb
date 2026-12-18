@@ -18,15 +18,15 @@ Atuei na evolução da camada **front-end e experiência do usuário (UI/UX)** s
 - CSS3
 - JavaScript (Vanilla)
 - Remix Icon
-- Figma (prototipação e ajustes de UI)
 - Git & GitHub
 
 ## 📸 Capturas de Tela
-*(Adicione aqui 2 ou 3 prints públicos da interface — ex.: Home no desktop, visualização no celular e alguma seção que você melhorou)*
+![Captura de tela 1](docs/print.png)
+![Captura de tela 2](docs/print1.png)
 
 | Desktop | Mobile |
 | :---: | :---: |
-| ![Desktop](docs/print-desktop.png) | ![Mobile](docs/print-mobile.png) |
+| ![Desktop](docs/desktop.png) | ![Mobile](docs/mobile.png) |
 
 ## 🔗 Site no ar
-- [Acesse o site oficial](https://legalizareurb.com.br/)
+- [Legaliza REURB](https://legalizareurb.com.br/)
