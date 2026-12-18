@@ -22,12 +22,12 @@ Atuei na evolução da camada **front-end e experiência do usuário (UI/UX)** s
 
 ## 📸 Capturas de Tela
 
-<img src="docs/print1.PNG" alt="Captura de tela 1" width="400"> <img src="docs/print2.PNG" alt="Captura de tela 2" width="200">
+<img src="docs/print2.PNG" alt="Captura de tela 2" width="150"> <img src="docs/print1.PNG" alt="Captura de tela 1" width="400">
 
 
 | Desktop | Mobile |
 | :---: | :---: |
-| ![Desktop](docs/desktop.PNG) | ![Mobile](docs/mobile.PNG) |
+| <img src="docs/desktop.PNG" alt="Desktop" width="420"> | <img src="docs/mobile.PNG" alt="Mobile" width="180"> |
 
 ## 🔗 Site no ar
 - [Legaliza REURB](https://legalizareurb.com.br/)
